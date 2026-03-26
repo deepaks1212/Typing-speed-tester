@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Typing Speed Test</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Typing Speed Test</h1>
+
+    <div class="timer-selection">
+      <label>Select Timer:</label>
+      <select id="timeOption">
+        <option value="15">15 Seconds</option>
+        <option value="30" selected>30 Seconds</option>
+        <option value="60">1 Minute</option>
+      </select>
+    </div>
+
+    <div id="sentenceContainer" class="sentence-container">
+      Click Start to begin...
+    </div>
+
+    <input type="text" id="input" placeholder="Start typing here..." disabled>
+
+    <div class="results">
+      <p>Time: <span id="time">0</span>s</p>
+      <p>WPM: <span id="wpm">0</span></p>
+      <p>Accuracy: <span id="accuracy">0</span>%</p>
+    </div>
+
+    <div class="buttons">
+      <button onclick="startTest()">Start</button>
+      <button onclick="resetTest()">Reset</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
